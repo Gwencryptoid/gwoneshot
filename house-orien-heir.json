@@ -34,28 +34,31 @@
       ],
       "feats": [
         {
-          "Mark of Passage": true
+          "name": "Mark of Passage"
         }
       ],
-      "equipment": [
-        "A set of fine clothes",
-        "a signet ring bearing the House Orien crest",
-        "a letter of introduction from your house",
-        "a pouch containing 15 gp"
+      "startingEquipment": [
+        {
+          "A": [
+            "cartographer's tools",
+            "fine clothes",
+            "map",
+            "map or scroll case",
+            "18 gp"
+          ]
+        },
+        {
+          "B": [
+            "50 gp"
+          ]
+        }
       ],
       "entries": [
         {
           "type": "entries",
           "name": "House Orien Heir",
           "entries": [
-            "You are an heir to House Orien, the dragonmarked house of transportation and couriers. You have been raised to value speed, reliability, and the far-reaching connections of your house.",
-            {
-              "type": "entries",
-              "name": "Feature: House Connections",
-              "entries": [
-                "You have access to the resources and network of House Orien. While in a settlement or along a trade route, you can secure passage, lodging, or information through House Orien agents. You can also call in a favor from the house once per long rest, subject to the DM's discretion."
-              ]
-            }
+            "Before the Last War, Orien's influence covered Khorvaire, and its trade roads and lightning rails connected the continent. The war severed these arteries, and House Orien has yet to fully recover. You are an heir to this legacy, trained to value speed, reliability, and the far-reaching connections of your house."
           ]
         }
       ]
