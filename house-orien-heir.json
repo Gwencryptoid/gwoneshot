@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "sources": [
+      {
+        "json": "EFA",
+        "abbreviation": "EFA",
+        "full": "Eberron: Forge of the Artificer",
+        "version": "1.0.0",
+        "authors": ["Wizards of the Coast"],
+        "convertedBy": ["Plutonium Import Fix"]
+      }
+    ]
+  },
+  "background": [
+    {
+      "name": "House Orien Heir",
+      "source": "EFA",
+      "page": 0,
+      "skillProficiencies": [
+        {
+          "acrobatics": true,
+          "athletics": true
+        }
+      ],
+      "toolProficiencies": [
+        {
+          "cartographer's tools": true
+        }
+      ],
+      "languageProficiencies": [
+        {
+          "anyStandard": 1
+        }
+      ],
+      "feats": [
+        {
+          "Mark of Passage": true
+        }
+      ],
+      "equipment": [
+        "A set of fine clothes",
+        "a signet ring bearing the House Orien crest",
+        "a letter of introduction from your house",
+        "a pouch containing 15 gp"
+      ],
+      "entries": [
+        {
+          "type": "entries",
+          "name": "House Orien Heir",
+          "entries": [
+            "You are an heir to House Orien, the dragonmarked house of transportation and couriers. You have been raised to value speed, reliability, and the far-reaching connections of your house.",
+            {
+              "type": "entries",
+              "name": "Feature: House Connections",
+              "entries": [
+                "You have access to the resources and network of House Orien. While in a settlement or along a trade route, you can secure passage, lodging, or information through House Orien agents. You can also call in a favor from the house once per long rest, subject to the DM's discretion."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
